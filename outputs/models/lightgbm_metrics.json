@@ -1,0 +1,407 @@
+{
+  "input_path": "outputs/processed/note_samples.csv",
+  "random_state": 42,
+  "leakage_exclusions": [
+    "duration",
+    "gongche",
+    "gongche_pitch",
+    "target_duration",
+    "target_interval"
+  ],
+  "targets": {
+    "target_interval": {
+      "feature_columns": [
+        "line_id",
+        "lyric_id",
+        "gongche_id",
+        "lyric",
+        "lyric_modern_tone",
+        "lyric_is_entering",
+        "beat_id",
+        "qupai",
+        "volume_region",
+        "volume_mode",
+        "source",
+        "prev_pitch",
+        "prev_interval",
+        "prev_duration",
+        "position_in_line",
+        "position_ratio",
+        "line_length",
+        "is_line_start",
+        "is_line_end",
+        "beat_note_count",
+        "is_rubato",
+        "beat_tone_yiyang",
+        "beat_type",
+        "beat_label",
+        "lyric_guangyun_tone",
+        "multi_rhythm_num",
+        "multi_rhythm_id",
+        "rhythm"
+      ],
+      "splits": {
+        "train": {
+          "row_count": 19757,
+          "song_count": 277
+        },
+        "valid": {
+          "row_count": 4048,
+          "song_count": 59
+        },
+        "test": {
+          "row_count": 4105,
+          "song_count": 60
+        }
+      },
+      "models": {
+        "lightgbm": {
+          "train": {
+            "accuracy": 0.8861163132054461,
+            "macro_f1": 0.9569729177499232,
+            "weighted_f1": 0.8855214419546887,
+            "row_count": 19757,
+            "song_count": 277,
+            "top_classes": [
+              {
+                "class": "-2.0",
+                "count": 5519
+              },
+              {
+                "class": "2.0",
+                "count": 3648
+              },
+              {
+                "class": "0.0",
+                "count": 2269
+              },
+              {
+                "class": "-1.0",
+                "count": 1776
+              },
+              {
+                "class": "3.0",
+                "count": 1532
+              },
+              {
+                "class": "5.0",
+                "count": 999
+              },
+              {
+                "class": "-3.0",
+                "count": 787
+              },
+              {
+                "class": "-5.0",
+                "count": 732
+              },
+              {
+                "class": "-7.0",
+                "count": 471
+              },
+              {
+                "class": "-4.0",
+                "count": 453
+              }
+            ]
+          },
+          "valid": {
+            "accuracy": 0.6022727272727273,
+            "macro_f1": 0.3476253301687745,
+            "weighted_f1": 0.609016850935509,
+            "row_count": 4048,
+            "song_count": 59,
+            "top_classes": [
+              {
+                "class": "-2.0",
+                "count": 1216
+              },
+              {
+                "class": "2.0",
+                "count": 750
+              },
+              {
+                "class": "0.0",
+                "count": 403
+              },
+              {
+                "class": "3.0",
+                "count": 348
+              },
+              {
+                "class": "-1.0",
+                "count": 342
+              },
+              {
+                "class": "-3.0",
+                "count": 198
+              },
+              {
+                "class": "5.0",
+                "count": 164
+              },
+              {
+                "class": "-5.0",
+                "count": 157
+              },
+              {
+                "class": "-4.0",
+                "count": 94
+              },
+              {
+                "class": "-7.0",
+                "count": 70
+              }
+            ]
+          },
+          "test": {
+            "accuracy": 0.5783191230207064,
+            "macro_f1": 0.34668505405594113,
+            "weighted_f1": 0.5852389466899538,
+            "row_count": 4105,
+            "song_count": 60,
+            "top_classes": [
+              {
+                "class": "-2.0",
+                "count": 1114
+              },
+              {
+                "class": "2.0",
+                "count": 777
+              },
+              {
+                "class": "0.0",
+                "count": 473
+              },
+              {
+                "class": "3.0",
+                "count": 331
+              },
+              {
+                "class": "-1.0",
+                "count": 328
+              },
+              {
+                "class": "-3.0",
+                "count": 194
+              },
+              {
+                "class": "5.0",
+                "count": 179
+              },
+              {
+                "class": "-5.0",
+                "count": 167
+              },
+              {
+                "class": "-7.0",
+                "count": 91
+              },
+              {
+                "class": "-4.0",
+                "count": 85
+              }
+            ]
+          }
+        }
+      }
+    },
+    "target_duration": {
+      "feature_columns": [
+        "line_id",
+        "lyric_id",
+        "gongche_id",
+        "lyric",
+        "lyric_modern_tone",
+        "lyric_is_entering",
+        "beat_id",
+        "qupai",
+        "volume_region",
+        "volume_mode",
+        "source",
+        "prev_pitch",
+        "prev_interval",
+        "prev_duration",
+        "position_in_line",
+        "position_ratio",
+        "line_length",
+        "is_line_start",
+        "is_line_end",
+        "beat_note_count",
+        "is_rubato",
+        "beat_tone_yiyang",
+        "beat_type",
+        "beat_label",
+        "lyric_guangyun_tone",
+        "multi_rhythm_num",
+        "multi_rhythm_id",
+        "rhythm"
+      ],
+      "splits": {
+        "train": {
+          "row_count": 20034,
+          "song_count": 277
+        },
+        "valid": {
+          "row_count": 4107,
+          "song_count": 59
+        },
+        "test": {
+          "row_count": 4165,
+          "song_count": 60
+        }
+      },
+      "models": {
+        "lightgbm": {
+          "train": {
+            "accuracy": 0.93895377857642,
+            "macro_f1": 0.9833250192428498,
+            "weighted_f1": 0.9387169004352337,
+            "row_count": 20034,
+            "song_count": 277,
+            "top_classes": [
+              {
+                "class": "0.25",
+                "count": 10631
+              },
+              {
+                "class": "0.125",
+                "count": 6556
+              },
+              {
+                "class": "0.5",
+                "count": 2329
+              },
+              {
+                "class": "0.0625",
+                "count": 331
+              },
+              {
+                "class": "0.375",
+                "count": 72
+              },
+              {
+                "class": "0.1875",
+                "count": 62
+              },
+              {
+                "class": "1.0",
+                "count": 29
+              },
+              {
+                "class": "0.09375",
+                "count": 8
+              },
+              {
+                "class": "0.03125",
+                "count": 8
+              },
+              {
+                "class": "0.75",
+                "count": 8
+              }
+            ]
+          },
+          "valid": {
+            "accuracy": 0.8392987582176772,
+            "macro_f1": 0.568529134936254,
+            "weighted_f1": 0.8380220076211118,
+            "row_count": 4107,
+            "song_count": 59,
+            "top_classes": [
+              {
+                "class": "0.25",
+                "count": 2150
+              },
+              {
+                "class": "0.125",
+                "count": 1426
+              },
+              {
+                "class": "0.5",
+                "count": 411
+              },
+              {
+                "class": "0.0625",
+                "count": 82
+              },
+              {
+                "class": "0.375",
+                "count": 21
+              },
+              {
+                "class": "0.1875",
+                "count": 13
+              },
+              {
+                "class": "1.0",
+                "count": 1
+              },
+              {
+                "class": "1.5",
+                "count": 1
+              },
+              {
+                "class": "0.09375",
+                "count": 1
+              },
+              {
+                "class": "0.03125",
+                "count": 1
+              }
+            ]
+          },
+          "test": {
+            "accuracy": 0.8108043217286914,
+            "macro_f1": 0.5081784482705559,
+            "weighted_f1": 0.8095229418465647,
+            "row_count": 4165,
+            "song_count": 60,
+            "top_classes": [
+              {
+                "class": "0.25",
+                "count": 2145
+              },
+              {
+                "class": "0.125",
+                "count": 1324
+              },
+              {
+                "class": "0.5",
+                "count": 513
+              },
+              {
+                "class": "0.0625",
+                "count": 120
+              },
+              {
+                "class": "0.1875",
+                "count": 32
+              },
+              {
+                "class": "0.375",
+                "count": 22
+              },
+              {
+                "class": "0.75",
+                "count": 3
+              },
+              {
+                "class": "0.09375",
+                "count": 2
+              },
+              {
+                "class": "0.03125",
+                "count": 2
+              },
+              {
+                "class": "0.875",
+                "count": 1
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+}
