@@ -1,0 +1,10 @@
+JiuGongDataSet/
+
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+
+outputs/models/*.joblib
+outputs/models/*.pkl
+outputs/models/*.bin
