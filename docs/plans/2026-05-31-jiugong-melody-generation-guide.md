@@ -71,9 +71,9 @@ D:\Code\计算机音乐\Final
 
 如果时间紧，可以不做 notebook，只保留 `src` 脚本和 `outputs` 结果。
 
-## 3. 四人分工
+## 3. 工作模块
 
-成员 A：数据与特征
+数据与特征
 
 - 读取 `FINAL_SONGS.csv`、`FINAL_NOTES.csv`、`FINAL_BEATS.csv`。
 - 清洗缺失值和异常数据。
@@ -81,21 +81,21 @@ D:\Code\计算机音乐\Final
 - 构建训练样本。
 - 输出数据统计图。
 
-成员 B：模型与训练
+模型与训练
 
 - 实现统计 baseline。
 - 训练 LightGBM/XGBoost/Random Forest 主模型。
 - 做训练集、验证集、测试集划分。
 - 输出模型指标和消融实验。
 
-成员 C：生成与导出
+生成与导出
 
 - 实现歌词输入到旋律输出。
 - 加入音域、大跳、句末落音、标点停顿等后处理。
 - 导出 MIDI 或 MusicXML。
 - 尝试用 Ace Studio、MuseScore、FluidSynth 或其他工具生成音频。
 
-成员 D：评价、报告、展示
+评价、报告、展示
 
 - 实现客观评价指标。
 - 设计 MOS 主观问卷。

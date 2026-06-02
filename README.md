@@ -2,7 +2,7 @@
 
 本项目是计算机音乐期末作业的一部分，目标是基于九宫大成数据集完成中文歌词驱动的旋律建模，并为后续旋律生成与曲牌风格相似度评价提供可复现的数据和模型流程。
 
-当前仓库重点包含成员 A 的数据与特征工程产物，以及成员 B 的模型训练、评估和交接文档。
+当前仓库重点包含数据与特征工程产物，以及模型训练、评估和交接文档。
 
 ## 项目内容
 
@@ -18,12 +18,12 @@
 
 ```text
 src/
-  data_prepare.py       # 成员 A：数据读取、统计和样本生成
-  features.py           # 成员 A：特征工程
-  modeling.py           # 成员 B：泄漏安全的建模工具
-  train_baseline.py     # 成员 B：Dummy / Logistic Regression baseline
-  train_lightgbm.py     # 成员 B：LightGBM 模型训练
-  evaluate_models.py    # 成员 B：指标汇总
+  data_prepare.py       # 数据读取、统计和样本生成
+  features.py           # 特征工程
+  modeling.py           # 泄漏安全的建模工具
+  train_baseline.py     # Dummy / Logistic Regression baseline
+  train_lightgbm.py     # LightGBM 模型训练
+  evaluate_models.py    # 指标汇总
 
 tests/
   test_features.py
@@ -38,7 +38,7 @@ outputs/
 
 ## 数据说明
 
-原始数据目录 `JiuGongDataSet/` 不上传到 GitHub。复现成员 A 的完整数据处理流程时，需要在项目根目录手动放置：
+原始数据目录 `JiuGongDataSet/` 不上传到 GitHub。复现完整数据处理流程时，需要在项目根目录手动放置：
 
 ```text
 JiuGongDataSet/
@@ -48,13 +48,13 @@ JiuGongDataSet/
   musicxml/
 ```
 
-仓库已保留成员 A 输出的处理后样本：
+仓库已保留处理后的训练样本：
 
 ```text
 outputs/processed/note_samples.csv
 ```
 
-因此如果只复现成员 B 的模型训练，可以直接使用该文件。
+因此如果只复现模型训练，可以直接使用该文件。
 
 ## 环境安装
 
@@ -133,7 +133,7 @@ outputs/models/target_interval_lightgbm.joblib
 outputs/models/target_duration_lightgbm.joblib
 ```
 
-下游生成成员需要使用模型时，应从本地训练结果或线下文件包中获取 `.joblib` 文件。
+下游生成流程需要使用模型时，应从本地训练结果或线下文件包中获取 `.joblib` 文件。
 
 ## GitHub 上传说明
 

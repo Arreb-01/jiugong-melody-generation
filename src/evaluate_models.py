@@ -90,7 +90,7 @@ def _format_row(row: dict[str, Any]) -> dict[str, str]:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Summarize member B model metrics.")
+    parser = argparse.ArgumentParser(description="Summarize model metrics.")
     parser.add_argument("--metrics", nargs="+", required=True)
     return parser.parse_args()
 

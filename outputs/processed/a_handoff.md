@@ -1,4 +1,4 @@
-# 组员 A 交接说明
+# 数据处理交接说明
 
 ## 已完成
 - 读取 `FINAL_SONGS.csv`, `FINAL_NOTES.csv`, `FINAL_BEATS.csv`。
@@ -6,8 +6,8 @@
 - 构建音符级训练样本，包含歌词、曲牌、宫调、南北词、前序旋律上下文、句内位置和目标变量。
 - 输出数据统计表和基础可视化图。
 
-## 给组员 B 的入口
-- 训练样本：`C:/Users/14583/xwechat_files/wxid_k1watpfdsuta12_ad2b/msg/file/2026-05/JiuGongDataSet/outputs/processed/note_samples.csv`
+## 模型训练入口
+- 训练样本：`outputs/processed/note_samples.csv`
 - 目标列：`target_interval`, `target_duration`。
 - 推荐先训练音程分类模型，再训练时值分类/回归模型。
 - 划分训练/验证/测试集时应按 `polyu_id` 分组，避免同一曲目的音符同时出现在训练集和测试集。

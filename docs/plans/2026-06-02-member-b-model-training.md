@@ -1,10 +1,10 @@
-# Member B Model Training Implementation Plan
+# Model Training Implementation Plan
 
 > **For Claude:** REQUIRED SUB-SKILL: Use superpowers:executing-plans to implement this plan task-by-task.
 
-**Goal:** Build leakage-safe melody interval and duration prediction models from A's `outputs/processed/note_samples.csv`.
+**Goal:** Build leakage-safe melody interval and duration prediction models from `outputs/processed/note_samples.csv`.
 
-**Architecture:** Keep A's data pipeline read-only and add B-owned modeling code. Load the prepared note-level samples, create group-aware train/valid/test splits by `polyu_id`, train baseline classifiers for `target_interval` and `target_duration`, and save metrics plus model artifacts under `outputs/models/`.
+**Architecture:** Keep the data pipeline read-only and add modeling code. Load the prepared note-level samples, create group-aware train/valid/test splits by `polyu_id`, train baseline classifiers for `target_interval` and `target_duration`, and save metrics plus model artifacts under `outputs/models/`.
 
 **Tech Stack:** Python, pandas, scikit-learn, joblib, unittest.
 
@@ -187,7 +187,7 @@ Include:
 
 ---
 
-### Task 5: Hand Off to Generation Member
+### Task 5: Hand Off to Generation Workflow
 
 **Files:**
 - Create: `outputs/models/b_handoff.md`
@@ -211,4 +211,3 @@ python -m src.evaluate_models --metrics outputs/models/baseline_metrics.json
 ```
 
 Expected: tests pass and metrics are readable.
-
