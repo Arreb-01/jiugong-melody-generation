@@ -8,6 +8,9 @@ __pycache__/
 outputs/models/*.joblib
 outputs/models/*.pkl
 outputs/models/*.bin
+.collaborator
 
+AGENTS.md
 *.docx
-report/
+docs/plans/
+**/*_handoff.md

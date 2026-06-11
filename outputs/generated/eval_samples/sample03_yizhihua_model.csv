@@ -1,0 +1,9 @@
+﻿event_id,lyric,is_rest,line_id,lyric_id,pitch,midi_note,interval,duration,start_quarter,end_quarter,qupai,volume_mode,volume_region,strategy
+1,花,False,1,1,4.0,64,0.0,0.5,0.0,2.0,一枝花,仙呂調套曲,北詞,model:lightgbm
+2,影,False,1,2,2.0,62,-2.0,0.25,2.0,3.0,一枝花,仙呂調套曲,北詞,model:lightgbm
+3,轻,False,1,3,4.0,64,2.0,0.5,3.0,5.0,一枝花,仙呂調套曲,北詞,model:lightgbm
+4,摇,False,1,4,4.0,64,0.0,0.25,5.0,6.0,一枝花,仙呂調套曲,北詞,model:lightgbm
+5,过,False,1,5,2.0,62,-2.0,0.5,6.0,8.0,一枝花,仙呂調套曲,北詞,model:lightgbm
+6,小,False,1,6,-3.0,57,-5.0,0.125,8.0,8.5,一枝花,仙呂調套曲,北詞,model:lightgbm
+7,楼,False,1,7,-3.0,57,0.0,0.5,8.5,10.5,一枝花,仙呂調套曲,北詞,model:lightgbm
+8,。,True,1,7,,,,0.5,10.5,12.5,一枝花,仙呂調套曲,北詞,model:lightgbm

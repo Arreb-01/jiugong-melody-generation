@@ -1,0 +1,9 @@
+﻿event_id,lyric,is_rest,line_id,lyric_id,pitch,midi_note,interval,duration,start_quarter,end_quarter,qupai,volume_mode,volume_region,strategy
+1,短,False,1,1,-3.0,57,0.0,0.25,0.0,1.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+2,歌,False,1,2,0.0,60,3.0,0.25,1.0,2.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+3,声,False,1,3,2.0,62,2.0,0.25,2.0,3.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+4,里,False,1,4,-3.0,57,-5.0,0.25,3.0,4.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+5,故,False,1,5,2.0,62,5.0,0.25,4.0,5.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+6,人,False,1,6,4.0,64,2.0,0.25,5.0,6.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+7,来,False,1,7,-3.0,57,-7.0,0.25,6.0,7.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm
+8,。,True,1,7,,,,0.5,7.0,9.0,醋葫蘆,仙呂調套曲,北詞,model:lightgbm

@@ -1,0 +1,9 @@
+﻿event_id,lyric,is_rest,line_id,lyric_id,pitch,midi_note,interval,duration,start_quarter,end_quarter,qupai,volume_mode,volume_region,strategy
+1,小,False,1,1,2.0,62,0.0,0.25,0.0,1.0,上小樓,仙呂調套曲,北詞,conditional_stats
+2,楼,False,1,2,0.0,60,-2.0,0.125,1.0,1.5,上小樓,仙呂調套曲,北詞,conditional_stats
+3,一,False,1,3,-1.0,59,-1.0,0.0625,1.5,1.75,上小樓,仙呂調套曲,北詞,conditional_stats
+4,夜,False,1,4,-3.0,57,-2.0,0.125,1.75,2.25,上小樓,仙呂調套曲,北詞,conditional_stats
+5,听,False,1,5,-5.0,55,-2.0,0.25,2.25,3.25,上小樓,仙呂調套曲,北詞,conditional_stats
+6,春,False,1,6,-5.0,55,0.0,0.25,3.25,4.25,上小樓,仙呂調套曲,北詞,conditional_stats
+7,雨,False,1,7,-3.0,57,2.0,0.25,4.25,5.25,上小樓,仙呂調套曲,北詞,conditional_stats
+8,。,True,1,7,,,,0.5,5.25,7.25,上小樓,仙呂調套曲,北詞,conditional_stats

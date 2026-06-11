@@ -230,45 +230,6 @@ def save_samples(samples: pd.DataFrame, processed_dir: Path = PROCESSED_DIR) -> 
         return csv_path
 
 
-def write_handoff(
-    summary: pd.DataFrame,
-    selected_qupai: list[str],
-    sample_path: Path,
-    processed_dir: Path = PROCESSED_DIR,
-) -> None:
-    summary_markdown = _summary_to_markdown(summary)
-    content = [
-        "# 数据处理交接说明",
-        "",
-        "## 已完成",
-        "- 读取 `FINAL_SONGS.csv`, `FINAL_NOTES.csv`, `FINAL_BEATS.csv`。",
-        "- 按高频曲牌筛选实验子集。",
-        "- 构建音符级训练样本，包含歌词、曲牌、宫调、南北词、前序旋律上下文、句内位置和目标变量。",
-        "- 输出数据统计表和基础可视化图。",
-        "",
-        "## 模型训练入口",
-        f"- 训练样本：`{sample_path.as_posix()}`",
-        "- 目标列：`target_interval`, `target_duration`。",
-        "- 推荐先训练音程分类模型，再训练时值分类/回归模型。",
-        "- 划分训练/验证/测试集时应按 `polyu_id` 分组，避免同一曲目的音符同时出现在训练集和测试集。",
-        "",
-        "## 当前实验子集曲牌",
-        ", ".join(selected_qupai),
-        "",
-        "## 数据摘要",
-        summary_markdown,
-        "",
-    ]
-    (processed_dir / "a_handoff.md").write_text("\n".join(content), encoding="utf-8")
-
-
-def _summary_to_markdown(summary: pd.DataFrame) -> str:
-    lines = ["| metric | value |", "| --- | --- |"]
-    for row in summary.itertuples(index=False):
-        lines.append(f"| {row.metric} | {row.value} |")
-    return "\n".join(lines)
-
-
 def run(top_n: int = 10, min_songs: int = 20) -> None:
     songs, notes, beats = load_raw_data()
     selected_notes, selected_songs, selected_qupai = select_top_qupai_subset(
@@ -285,7 +246,6 @@ def run(top_n: int = 10, min_songs: int = 20) -> None:
     write_statistics_tables(songs, notes, selected_qupai)
     sample_path = save_samples(samples)
     write_figures(songs, notes, samples)
-    write_handoff(summary, selected_qupai, sample_path)
 
     metadata = {
         "top_n": top_n,

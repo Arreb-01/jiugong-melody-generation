@@ -199,7 +199,7 @@ def _json_value(value: Any) -> Any:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Train sklearn baseline models.")
+    parser = argparse.ArgumentParser(description="Train sklearn baseline models for melody prediction.")
     parser.add_argument("--input", default="outputs/processed/note_samples.csv")
     parser.add_argument("--output-dir", default="outputs/models")
     parser.add_argument("--random-state", type=int, default=42)

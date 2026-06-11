@@ -125,7 +125,7 @@ def _split_summary(frame: pd.DataFrame) -> dict[str, int]:
 
 
 def parse_args() -> argparse.Namespace:
-    parser = argparse.ArgumentParser(description="Train LightGBM models.")
+    parser = argparse.ArgumentParser(description="Train LightGBM models for melody prediction.")
     parser.add_argument("--input", default="outputs/processed/note_samples.csv")
     parser.add_argument("--output-dir", default="outputs/models")
     parser.add_argument("--random-state", type=int, default=42)

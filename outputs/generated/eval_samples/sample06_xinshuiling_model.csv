@@ -1,0 +1,9 @@
+﻿event_id,lyric,is_rest,line_id,lyric_id,pitch,midi_note,interval,duration,start_quarter,end_quarter,qupai,volume_mode,volume_region,strategy
+1,柳,False,1,1,4.0,64,0.0,0.25,0.0,1.0,新水令,仙呂調套曲,北詞,model:lightgbm
+2,外,False,1,2,9.0,69,5.0,0.5,1.0,3.0,新水令,仙呂調套曲,北詞,model:lightgbm
+3,斜,False,1,3,7.0,67,-2.0,0.25,3.0,4.0,新水令,仙呂調套曲,北詞,model:lightgbm
+4,阳,False,1,4,9.0,69,2.0,0.5,4.0,6.0,新水令,仙呂調套曲,北詞,model:lightgbm
+5,照,False,1,5,9.0,69,0.0,0.25,6.0,7.0,新水令,仙呂調套曲,北詞,model:lightgbm
+6,酒,False,1,6,4.0,64,-5.0,0.5,7.0,9.0,新水令,仙呂調套曲,北詞,model:lightgbm
+7,旗,False,1,7,4.0,64,0.0,0.25,9.0,10.0,新水令,仙呂調套曲,北詞,model:lightgbm
+8,。,True,1,7,,,,0.5,10.0,12.0,新水令,仙呂調套曲,北詞,model:lightgbm
